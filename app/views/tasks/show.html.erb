@@ -1,0 +1,11 @@
+<h2><%= Task.name %></h2>
+
+<p>Titre : <%= @task.title %></p>
+<p>Details : <%= @task.details %></p>
+<p>Statut : <%= @task.completed %></p>
+
+<%= link_to "Modifier cette tache", edit_task_path(@task) %>
+
+<%= link_to "Retour à la liste de tâches", tasks_path %>
+
+<%= link_to "Delete", task_path(@task), data: {turbo_method: :delete, turbo_confirm: "Are you sure?"} %>
